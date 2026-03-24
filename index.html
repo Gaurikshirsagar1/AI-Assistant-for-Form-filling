@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Assistant Recruitment Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Join Our Team</h1>
+            <p>Our voice assistant will help you fill out this form. Just click connect and start speaking!</p>
+        </header>
+
+        <main>
+            <div class="assistant-panel">
+                <button id="connectBtn" class="primary-btn">
+                    <span class="icon">🎤</span>
+                    <span id="btnText">Start Conversation</span>
+                </button>
+                <div id="statusIndicator" class="status-indicator">
+                    <div class="dot"></div>
+                    <span id="statusText">Ready to connect</span>
+                </div>
+            </div>
+
+            <form id="recruitmentForm" class="glass-panel">
+                <div class="form-group">
+                    <label for="input-fullName">Full Name</label>
+                    <input type="text" id="input-fullName" placeholder="What's your full name?" readonly>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="input-email">Email Address</label>
+                        <input type="email" id="input-email" placeholder="e.g., alex@example.com" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="input-phone">Phone Number</label>
+                        <input type="tel" id="input-phone" placeholder="Your contact number" readonly>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="input-role">Desired Role</label>
+                    <input type="text" id="input-role" placeholder="Which position are you interested in?" readonly>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="input-experience">Years of Experience</label>
+                        <input type="text" id="input-experience" placeholder="e.g., 5 years" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="input-skills">Key Skills</label>
+                        <input type="text" id="input-skills" placeholder="React, Node.js, etc." readonly>
+                    </div>
+                </div>
+
+                <button type="button" class="submit-btn" disabled>Submit Application</button>
+            </form>
+        </main>
+    </div>
+
+    <!-- Audio element for playback -->
+    <audio id="audioPlayer" autoplay></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
